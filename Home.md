@@ -1,16 +1,23 @@
+
 # Kata_speed
 
 Kata_speed is a Go AI engine that is designed to be fast, strong, and easy to run. It supports most GPU and CPU configurations, making it accessible to a wide range of users. It uses a well-trained private b30 network and is inspired by KataGo.
 
+
+
 ## OGS auto-account creator
 https://github.com/changcheng967/Online-Go.com-Account-Generator
+## OGS Active Game Rank Updater(Leela Zero Strong)
+https://github.com/changcheng967/OGS-Active-Game-Rank-Updater
+
+Press [here](https://github.com/changcheng967/OGS-Active-Game-Rank-Updater/blob/main/README.md) for instructions of using
 ## Key Features
 
 - **Strong Performance**: Enhanced algorithms for better gameplay.
 - **High Speed**: Optimized for quick decision-making.
 - **Broad Compatibility**: Supports most GPU and CPU configurations.
 - **Ease of Use**: Simple setup and configuration.
-- **Well-Trained Private b30 Network**: Utilizes a powerful network for improved performance.
+- **Well-Trained Private b20 Network**: Utilizes a powerful network for improved performance.
 
 ## Installation
 
@@ -60,25 +67,33 @@ Instructions:
 Customize Paths:
 Replace \path\to\Kata_speed with the actual path to your Kata_speed repository.
 
+
 Save the Script:
 Save the above script as solve_cuda_issue.bat.
+
 
 Run the Script:
 Right-click on solve_cuda_issue.bat and select "Run as administrator".
 This script automates the process of resolving the unsupported CUDA issue.
 
+
 Network Sharing Site
 Visit our network sharing site to download pre-trained networks and share your own.
+
 
 Contributing
 We welcome contributions from the community. If you would like to contribute, please contact changcheng6541@gmail.com with your GitHub username and email.
 
+
 Please see our Code of Conduct before contributing.
+
 
 License
 Kata_speed is licensed under the MIT License.
 
+
 Contact
 If you have any questions or need assistance, feel free to reach out to changcheng6541@gmail.com.
+
 
 Thank you for using Kata_speed and helping us improve our software!
